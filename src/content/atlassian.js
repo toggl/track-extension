@@ -136,7 +136,7 @@ const getDescription = (issueNumberElement) => () => {
   }
 
   const titleElement = document.querySelector(
-    'h1[data-testid="issue.views.issue-base.foundation.summary.heading"]',
+    'h1[data-testid="work.item.summary.heading"], h1[data-testid="issue.views.issue-base.foundation.summary.heading"]',
   )
   if (titleElement) {
     if (description) description += ' '

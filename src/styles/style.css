@@ -1661,10 +1661,12 @@ body.notion-body.dark .toggl-button.notion {
   margin-left: 12px;
 }
 
+/* Hidden like the row's own buttons, but still reachable with the keyboard */
 .toggl-button.taskade-task {
-  visibility: hidden;
+  opacity: 0;
 }
 
-[data-node-id] .title:hover .toggl-button.taskade-task {
-  visibility: visible;
+[data-node-id] .title:hover .toggl-button.taskade-task,
+[data-node-id] .title:focus-within .toggl-button.taskade-task {
+  opacity: 1;
 }

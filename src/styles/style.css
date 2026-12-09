@@ -1650,3 +1650,21 @@ body.notion-body.dark .toggl-button.notion {
 .toggl-button.odoo {
   margin-left: 10px;
 }
+
+/********* TASKADE *********/
+.toggl-button-taskade-wrapper {
+  display: flex;
+  align-items: center;
+  align-self: flex-start;
+  flex-shrink: 0;
+  height: 28px;
+  margin-left: 12px;
+}
+
+.toggl-button.taskade-task {
+  visibility: hidden;
+}
+
+[data-node-id] .title:hover .toggl-button.taskade-task {
+  visibility: visible;
+}

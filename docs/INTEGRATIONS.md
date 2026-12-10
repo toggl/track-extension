@@ -105,6 +105,7 @@
 - [Sprintly](https://sprint.ly)
 - [Taiga](https://taiga.io/)
 - [TargetProcess](https://www.targetprocess.com/)
+- [Taskade](https://www.taskade.com/)
 - [Teamleader](http://www.teamleader.eu/)
 - [Teamwork](https://www.teamwork.com/)
 - [Teamwork Desk](https://www.teamwork.com/desk)

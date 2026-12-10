@@ -621,6 +621,11 @@ export default {
     name: 'Targetprocess',
     aliasOf: 'targetprocess.com'
   },
+  'taskade.com': {
+    url: '*://*.taskade.com/*',
+    name: 'Taskade',
+    file: 'taskade.js'
+  },
   'app.teamleader.eu': {
     url: '*://app.teamleader.eu/*',
     name: 'Teamleader'

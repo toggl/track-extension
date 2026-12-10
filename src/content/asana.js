@@ -287,11 +287,12 @@ togglbutton.render('.TaskPane:not(.toggl)', { observe: true }, (taskPaneEl) => {
     autoTrackable: true,
   })
 
-  const injectContainer = taskPaneEl.querySelector(
-    '.TaskPaneExtraActionsButton',
-  )
+  const toolbar = taskPaneEl.querySelector('.TaskPaneToolbar-controls')
+  const divider = toolbar?.querySelector('.TaskPaneToolbar-pageToolbarDivider')
 
-  if (injectContainer) {
-    injectContainer.parentNode.insertBefore(link, injectContainer.nextSibling)
+  if (divider) {
+    divider.after(link)
+  } else if (toolbar) {
+    toolbar.prepend(link)
   }
 })

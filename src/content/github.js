@@ -97,6 +97,37 @@ togglbutton.render(
   },
 )
 
+// Pull Request Overview page (Feature Preview "New Pull Requests Overview")
+togglbutton.render(
+  '[data-testid="sticky-sidebar"]:not(.toggl)',
+  { observe: true },
+  function (elem) {
+    const prNumber = window.location.pathname.match(/\/pull\/(\d+)/)
+    if (!prNumber || elem.querySelector('.toggl-button')) {
+      return
+    }
+
+    const getDescription = () => {
+      const titleElem = $('h1 [class*="markdownTitle"]')
+      const title = titleElem ? titleElem.textContent.trim() : ''
+      return `#${prNumber[1]} ${title}`.trim()
+    }
+
+    const section = document.createElement('section')
+    section.classList.add('toggl')
+
+    const link = togglbutton.createTimerLink({
+      className: 'github',
+      description: getDescription,
+      projectName: window.location.pathname.split('/')[2] || null,
+      tags: getRepoTags,
+    })
+
+    section.appendChild(link)
+    elem.prepend(section)
+  },
+)
+
 // Issue Beta
 togglbutton.render(
   '[data-testid="issue-viewer-metadata-container"]:not(.toggl)',

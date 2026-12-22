@@ -429,6 +429,11 @@ export default {
     url: '*://*.minicrm.pl/*',
     name: 'Minicrm'
   },
+  'miro.com': {
+    url: '*://*.miro.com/*',
+    name: 'Miro',
+    file: 'miro.js'
+  },
   'newsletter2go.com': {
     url: '*://*.newsletter2go.com/*',
     name: 'Newsletter2go'

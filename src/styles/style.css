@@ -1670,3 +1670,17 @@ body.notion-body.dark .toggl-button.notion {
 [data-node-id] .title:focus-within .toggl-button.taskade-task {
   opacity: 1;
 }
+
+/********* MIRO *********/
+.toggl-button-miro-wrapper {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  height: 40px;
+  padding: 0 8px;
+}
+
+/* The extension sets `inline-block` inline, which leaves a baseline gap */
+.toggl-button-miro-wrapper > .toggl-button {
+  display: flex !important;
+}

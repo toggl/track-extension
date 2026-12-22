@@ -70,6 +70,7 @@
 - [MeisterTask](https://meistertask.com/)
 - [Microsoft Planner](https://tasks.office.com/)
 - [miniCRM](https://minicrm.pl/)
+- [Miro](https://miro.com/)
 - [Newsletter2Go](http://www.newsletter2go.com/)
 - [Notion](https://www.notion.so/)
 - [Nozbe](https://nozbe.com/)

@@ -161,6 +161,9 @@ togglbutton.inject(
         return title ? title.textContent.trim() : ''
       }
 
+      const actions = document.querySelector('.notion-topbar-action-buttons')
+      if (!actions) return
+
       const link = togglbutton.createTimerLink({
         className: 'notion',
         description: getDescription,
@@ -168,7 +171,7 @@ togglbutton.inject(
 
       const wrapper = createWrapper(link)
 
-      document.querySelector('.notion-topbar-action-buttons').prepend(wrapper)
+      actions.prepend(wrapper)
     },
   },
   { observe: true },

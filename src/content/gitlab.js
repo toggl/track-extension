@@ -80,10 +80,12 @@ function getId() {
 }
 
 function getProjectSelector() {
-  const el = document.querySelector(
-    'a[data-track-label="project_overview"] div[data-testid="nav-item-link-label"]',
-  )
-  return el ? el.textContent.trim() : ''
+  const link = document.querySelector('a[data-track-label="project_overview"]')
+  // GitLab does not render the label while the sidebar is collapsed.
+  const label = link?.querySelector('[data-testid="nav-item-link-label"]')
+  const name = label ? label.textContent : link?.getAttribute('aria-label')
+
+  return name ? name.trim() : ''
 }
 
 function tagsSelector() {
